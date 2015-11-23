@@ -45,3 +45,10 @@ Tente executar os seguintes comandos:
 `npm uninstall --save-dev gulp-sass`
 
 `npm install --save-dev gulp-sass@2`
+
+
+### delayed-stream
+
+Se você tiver problemas com o módulo _delayed-stream_
+
+Execute o comando `npm install -g delayed-stream`
