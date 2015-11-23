@@ -16,6 +16,12 @@ No fim deste guia temos a seção **Problemas conhecidos** que tratam de alguns 
 
 4. Faça clone do projeto [participacao-sitebase](https://github.com/pensandoodireito/participacao-sitebase) e siga as instruções para configuração descritas na home do projeto. Esse projeto servirá como serviço de dados a ser usado pelo app.
 
+Se você estiver usando o Mac OS X, poder necessário executar os seguintes passos adicionais:
+
+5. Instalar o _ios-sim_ para fazer deploy da aplicação no simulador: `npm install -g ios-sim`
+
+6. Instalar o _ios-deploy_ para fazer deploy da aplicação nos dispositivos: `npm install -g ios-deploy`
+
 ## Problemas conhecidos
 
 ### Gulp
